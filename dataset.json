@@ -1,0 +1,26 @@
+{
+  "legacySPA": {
+    "cpuMs": 1204.7,
+    "bundleKb": 890,
+    "apiCalls": 12,
+    "avgInstances": 60
+  },
+
+  "lightweightSSR": {
+    "cpuMs": 226.6,
+    "bundleKb": 312,
+    "apiCalls": 5,
+    "avgInstances": 32
+  },
+
+  "energyModel": {
+    "cpuEnergyPerMs": 0.00042,
+    "networkEnergyPerKb": 0.0002,
+    "instanceEnergyPerHour": 0.6
+  },
+
+  "trafficProfile": {
+    "monthlyRequests": 5500000000,
+    "peakMultiplier": 2.5
+  }
+}
